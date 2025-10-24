@@ -28,12 +28,14 @@ public class DogWalkCompany {
     public int numAvailableDogs(int hour) {
         return schedule[hour];
     }
-    public void updateDogs(int hour, int numberDogsWalked){
+
+    public void updateDogs(int hour, int numberDogsWalked) {
         schedule[hour] -= numberDogsWalked;
 
-
     }
+
 }
+
 
 
     
